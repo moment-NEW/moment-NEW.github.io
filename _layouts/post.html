@@ -218,6 +218,10 @@ layout: default
                 <!-- giscus 评论 start -->
                 {% if site.giscus.enable %}
                 {% unless page.password or page.password_sha %}
+                <!-- 备用入口：giscus.app(Vercel) 国内访问不稳时，读者仍可去仓库 Discussions 留言 -->
+                <p style="text-align: center; font-size: 13px; color: #999; margin: 8px 0;">
+                    评论区加载慢或打不开？<a href="https://github.com/{{ site.giscus.repo }}/discussions" target="_blank" rel="noopener">去 GitHub Discussions 留言</a>
+                </p>
                 <div class="comments-giscus">
                     <script src="https://giscus.app/client.js"
                         data-repo="{{ site.giscus.repo }}"
