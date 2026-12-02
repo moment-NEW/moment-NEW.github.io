@@ -281,6 +281,25 @@
             /* when the rail detaches on scroll, 100% would mean 100% of the
                viewport — pin it to the width it has while sitting in the card */
             width: 159px !important;
+            /* a detached rail no longer scrolls with the page, so a TOC taller
+               than the viewport (e.g. the MGS post with 33 headings) would pin
+               its tail below the fold with no scrollbar to reach it. Clamp it
+               to the viewport — the stock top: -21px gives the +21px — and
+               let it scroll internally instead. */
+            height: calc(100vh + 21px) !important;
+            overflow-y: auto !important;
+            overflow-x: hidden !important;
+            scrollbar-width: thin;
+            scrollbar-color: var(--sov-black) transparent;
+        }
+        .side-catalog.fixed::-webkit-scrollbar {
+            width: 4px;
+        }
+        .side-catalog.fixed::-webkit-scrollbar-thumb {
+            background-color: var(--sov-black);
+        }
+        .side-catalog.fixed::-webkit-scrollbar-track {
+            background: transparent;
         }
         .side-catalog hr {
             width: 100% !important;
