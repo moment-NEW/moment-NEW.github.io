@@ -7,5 +7,5 @@
 # 用法：增删改这里 → commit & push → GitHub Pages 重新构建后生效
 - id: 2026-11-22-welcome
   title: 公告
-  body: "网络开发笔记更新了</b>lab4会问的大部分内容</b>。此外Zig相关也有更新！"
+  body: "<div style="border-left:4px solid var(--sov-red);background:#f7f7f7;padding:10px 12px;">《人月神话》新增<b>风险管理</b>与<b>质量管理</b>两节。</div> 《我在冬日所读的》也有更新！"
   date: 2026-12-01
