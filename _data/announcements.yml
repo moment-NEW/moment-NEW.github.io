@@ -10,3 +10,9 @@
   body: |
     <div style="border-left:4px solid var(--sov-red);background:#f7f7f7;padding:10px 12px;">《人月神话》新增<b>风险管理</b>与<b>质量管理</b>两节。</div> 《我在冬日所读的》也有更新！
   date: 2026-12-06
+
+- id: 2026-12-14-information
+  title: 公告
+  body: |
+    <div style="border-left:4px solid var(--sov-red);background:#f7f7f7;padding:10px 12px;">回过头去补充了<b>指针</b>相关知识！请看<a href="/2026/08/15/我真的搞明白C了吗/">《我真的搞明白C了吗》</a>。</div>
+  date: 2026-12-14
